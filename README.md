@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Victorabel1
-- 👀 I’m interested in Data Science, Data Engineering and Bioinformatics [Exploring Backend Engineering]
-- 💞️ I’m looking to collaborate on projects around Data Science/Engineering, Backend (NodeJS), and Bioinformatics. 
+👋 Hi, I’m @Victorabel1
+👀 I’m interested in Machine Learning, Data & Backend Engineering, and Bioinformatics
+💞️ I’m looking to collaborate on projects around AI/ML, Backend (Node.js), and Bioinformatics. 
 
